@@ -1,9 +1,9 @@
-**1. Set SHELL env = /bin/bash**
+# 1. Set SHELL env = /bin/bash**
 history
     1  echo $SHELL
     2  SHELL=/bin/bash
 
-**2. Setting up tux.config **
+# 2. Setting up tux.config **
 leichen@gpu-compute4$ emacs .tmux.config
 leichen@gpu-compute4$ pwd
 /home/home2/leichen
@@ -18,18 +18,14 @@ default-shell path
 Specify the default shell. This is used as the login shell for new windows when the default-command option is set to empty, and must be the full path of the executable. When started tmux tries to set a default value from the first suitable of the SHELL environment variable, the shell returned by getpwuid(3), or /bin/sh. This option should be configured when tmux is used as a login shell.
 So, in your tmux.conf:
 
-# set shell
-set -g default-shell /bin/zsh
-and if you want you can add default command each time, when we start a new window:
-
-# Retach userspaces
+** Retach userspaces
 set -g default-command "reattach-to-user-namespace -l zsh"
 https://stackoverflow.com/questions/23318284/change-tmux-default-to-zsh
 
    24  tmux show -g | cat > ~/.tmux.config
 
 
-**3. CUDA_VISIBLE_DEVICES**
+# 3. CUDA_VISIBLE_DEVICES**
 
 The problem was caused by not setting the CUDA_VISIBLE_DEVICES variable within the shell correctly.
 
