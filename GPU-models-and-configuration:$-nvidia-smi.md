@@ -43,3 +43,7 @@ export CUDA_VISIBLE_DEVICES=0,1
 or
 
 CUDA_VISIBLE_DEVICES=0,1 ./cuda_executable
+
+
+# nvidia-smi
+[Understanding nvidia-smi info](https://www.microway.com/hpc-tech-tips/nvidia-smi_control-your-gpus/)
