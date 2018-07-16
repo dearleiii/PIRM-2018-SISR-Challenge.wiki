@@ -2,6 +2,8 @@ Check CUDA running:
 cuda.set_device()
 cuda.current_device()
 
+
+[Intuitive understanding of Model/Data Parallel](https://blog.rescale.com/deep-learning-with-multiple-gpus-on-rescale-torch/)
 [Cuda Semantics Official CUDA page ](https://pytorch.org/docs/stable/notes/cuda.html)
 
 [DataParallel source code ](http://hangzh.com/PyTorch-Encoding/_modules/encoding/parallel.html)
