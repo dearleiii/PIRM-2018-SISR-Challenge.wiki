@@ -1,6 +1,19 @@
 1. Serialization Semantics: basic 
 [Serialization semantics](https://pytorch.org/docs/master/notes/serialization.html)
 
+The first (recommended) saves and loads only the model parameters:
+
+
+`torch.save(the_model.state_dict(), PATH)`
+
+Then later:
+
+
+`the_model = TheModelClass(*args, **kwargs)`
+
+`the_model.load_state_dict(torch.load(PATH))`
+
+
 If load_state_dict: 
 
 `leichen@gpu-compute2$ python3 load_model_test.py`
