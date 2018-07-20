@@ -12,6 +12,13 @@ Model Parallel:
 `approximator = torch.nn.DataParallel(APXM_edsr(), device_ids=[0, 1, 2, 3, 4])``
 `print("cuda.current_device=", torch.cuda.current_device())``
 `print(approximator)``
+
+
+ load_state_dict takes a state_dict, not a string path, so you’d need to do something like the following:
+
+`model = MyModel((1000,1000))`
+`model.load_state_dict(torch.load(model_path))`
+
 ***
 
 
